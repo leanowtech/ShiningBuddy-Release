@@ -1,111 +1,143 @@
+# Shining Buddy 发行记录
+
+[最新正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/latest) · [全部版本与安装包](https://github.com/leanowtech/ShiningBuddy-Release/releases)
+
+带 `rc` 的版本为预览版。点击各版本的「下载页」，在 **Assets** 中选择安装包。每个版本单独提供附件和 SHA-256 校验值。
+
+正式版说明　[v0.9.10](releases/v0.9.10.md) · [v0.9.9](releases/v0.9.9.md) · [v0.9.8](releases/v0.9.8.md) · [v0.9.7](releases/v0.9.7.md) · [v0.9.6](releases/v0.9.6.md) · [v0.9.5](releases/v0.9.5.md) · [v0.9.4](releases/v0.9.4.md)
+
+Git 标签指向公开文档提交。程序的构建来源记录在安装包和 `release-manifest.json` 中。附件和平台验证情况以对应版本的 GitHub Release 为准。
+
+## v0.9.10
+
+工作台新增「快速前往」，支持反向代理、长任务续接、定时任务成果核验和签名更新。修复微信登录、跨项目写入、工具审批和模型连接问题。旧版需手动升级一次，之后通过固定仓库 ID 检查更新。[发行说明](releases/v0.9.10.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10)
+
 ## v0.9.10-rc.10
 
-工作台新增「快速前往」，重新整理对话、日历、运行记录和设置。修复列表切换时残留旧详情、窄屏内容截断与维护页停止操作的问题。[发行说明](releases/v0.9.10-rc.10.md)
+工作台新增「快速前往」，重新整理对话、日历、运行记录和设置。修复列表切换时残留旧详情、窄屏内容截断与维护页停止操作的问题。[发行说明](releases/v0.9.10-rc.10.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.10)
 
 ## v0.9.10-rc.9
 
-修复跨项目写入失败、系统拦截误报为用户拒绝的问题，完善工具审批和等待状态。[发行说明](releases/v0.9.10-rc.9.md)
+修复跨项目写入失败、系统拦截误报为用户拒绝的问题，完善工具审批和等待状态。[发行说明](releases/v0.9.10-rc.9.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.9)
 
 ## v0.9.10-rc.8
 
-新助手默认启用创造模式和私人助理，新增模型默认使用百万上下文。修复模型建连失败和首次解锁时的中断问题。[发行说明](releases/v0.9.10-rc.8.md)
+新助手默认启用创造模式和私人助理，新增模型默认使用百万上下文。修复模型建连失败和首次解锁时的中断问题。[发行说明](releases/v0.9.10-rc.8.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.8)
 
 ## v0.9.10-rc.7
 
-支持 Nginx 域名和 HTTPS 访问，修复微信登录来源校验与实时连接问题。[发行说明与配置示例](releases/v0.9.10-rc.7.md)
+支持 Nginx 域名和 HTTPS 访问，修复微信登录来源校验与实时连接问题。[发行说明与配置示例](releases/v0.9.10-rc.7.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.7)
 
 ## v0.9.10-rc.6
 
-收不到微信登录确认时，可用绑定微信发送页面上的带码指令。修复宕机后登录申请一直排队和通知续接提醒未发出的问题。 [发行说明](releases/v0.9.10-rc.6.md)
+收不到微信登录确认时，可用绑定微信发送页面上的带码指令。修复宕机后登录申请一直排队和通知续接提醒未发出的问题。 [发行说明](releases/v0.9.10-rc.6.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.6)
 
 ## v0.9.10-rc.5
 
-支持自动纠正格式错误的工具参数，修复文件读取失败和后台命令退出时的占用问题，新增定时任务成果要求和单次通知设置。 [发行说明](releases/v0.9.10-rc.5.md)
+支持自动纠正格式错误的工具参数，修复文件读取失败和后台命令退出时的占用问题，新增定时任务成果要求和单次通知设置。 [发行说明](releases/v0.9.10-rc.5.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.5)
 
 ## v0.9.10-rc.3
 
-版本维护区分独立 CLI 与外部保活，修复公告误取消、保存覆盖、确认后重复操作和恢复版本误判，补充微信回执及停服诊断。 [发行说明](releases/v0.9.10-rc.3.md)
+版本维护区分独立 CLI 与外部保活，修复公告误取消、保存覆盖、确认后重复操作和恢复版本误判，补充微信回执及停服诊断。 [发行说明](releases/v0.9.10-rc.3.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.3)
 
 ## v0.9.10-rc.2
 
-修复版本维护页无法查看升级计划的问题，默认检查预览版，明确服务机器与本地下载的区别。 [发行说明](releases/v0.9.10-rc.2.md)
+修复版本维护页无法查看升级计划的问题，默认检查预览版，明确服务机器与本地下载的区别。 [发行说明](releases/v0.9.10-rc.2.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.2)
 
 ## v0.9.10-rc.1
 
-修复首次设置模型后微信仍提示未配置的问题，改善新用户配置引导、对话模型切换和 macOS 凭据初始化。 [发行说明](releases/v0.9.10-rc.1.md)
+修复首次设置模型后微信仍提示未配置的问题，改善新用户配置引导、对话模型切换和 macOS 凭据初始化。 [发行说明](releases/v0.9.10-rc.1.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10-rc.1)
 
 ## v0.9.9
 
-汇总 12 个预览版，改进长任务恢复、微信交付、日历与工作台，新增便携启停脚本，内置 kvault 升级到 `0.5.0-rc.4`。 [发行说明](releases/v0.9.9.md)
+汇总 12 个预览版，改进长任务恢复、微信交付、日历与工作台，新增便携启停脚本，内置 kvault 升级到 `0.5.0-rc.4`。 [发行说明](releases/v0.9.9.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9)
 
 ## v0.9.9-rc.12
 
-改善设置保存与进度回执、对话输入、定时任务返回和微信补发，并接入闪光巴蒂艺术 Logo。 [发行说明](releases/v0.9.9-rc.12.md)
+改善设置保存与进度回执、对话输入、定时任务返回和微信补发，并接入闪光巴蒂艺术 Logo。 [发行说明](releases/v0.9.9-rc.12.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.12)
 
 ## v0.9.9-rc.11
 
-修复长任务期间的对话错位和反复刷新，将定时任务主入口改为日历，改善手机导航及执行诊断。 [发行说明](releases/v0.9.9-rc.11.md)
+修复长任务期间的对话错位和反复刷新，将定时任务主入口改为日历，改善手机导航及执行诊断。 [发行说明](releases/v0.9.9-rc.11.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.11)
 
 ## v0.9.9-rc.10
 
 - 定时任务默认显示日历，项目概览整合会话、成果与长期助理。
-- 并行对话的进度、附件投递和运行诊断可分别追溯到原对象。[发行说明](releases/v0.9.9-rc.10.md)
+- 并行对话的进度、附件投递和运行诊断可分别追溯到原对象。[发行说明](releases/v0.9.9-rc.10.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.10)
 
 ## v0.9.9-rc.9
 
 - 修复新回复或图片加载时聊天历史阅读位置跳动。
 - 浏览器调用在操作尚未开始时返回具体原因，临时只读故障可由任务恢复。
-- 任务失败时仍可从原运行记录打开已核验的成果。详见 [发行说明](releases/v0.9.9-rc.9.md)。
+- 任务失败时仍可从原运行记录打开已核验的成果。详见 [发行说明](releases/v0.9.9-rc.9.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.9)。
 
 ## v0.9.9-rc.8
 
 - 工具在执行前被拒绝时显示具体原因，长任务可以继续执行其他步骤。
-- 控制响应丢失后按原调用核对回执，保留已有结果，避免重复执行和重复投递。详见 [发行说明](releases/v0.9.9-rc.8.md)。
+- 控制响应丢失后按原调用核对回执，保留已有结果，避免重复执行和重复投递。详见 [发行说明](releases/v0.9.9-rc.8.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.8)。
 
 ## v0.9.9-rc.7
 
 - macOS 和 Linux CLI 发行附带可移植的启停脚本。
-- 升级 DeepSeek Harness，验证旧会话续跑、工具审批和 Shell 回收。详见 [发行说明](releases/v0.9.9-rc.7.md)。
+- 升级 DeepSeek Harness，验证旧会话续跑、工具审批和 Shell 回收。详见 [发行说明](releases/v0.9.9-rc.7.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.7)。
 
 ## v0.9.9-rc.6
 
 - 微信网页登录审批显示请求 IP 和浏览器 UA。
 - 改善长任务续接、工具授权和凭据恢复，减少旧任务和后台清理阻塞新任务的情况。
-- 详见 [发行说明](releases/v0.9.9-rc.6.md)。
+- 详见 [发行说明](releases/v0.9.9-rc.6.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.6)。
 
 ## v0.9.9-rc.5
 
 - 微信支持查询原附件和补发同一版本。
 - 修复后台命令自锁、模型凭据排队到期及浏览器预览错误。
-- 详见 [发行说明](releases/v0.9.9-rc.5.md)。
+- 详见 [发行说明](releases/v0.9.9-rc.5.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.5)。
 
 ## v0.9.9-rc.4
 
 - 工具等待回执丢失后复用原票据，减少长任务被意外打断。
 - 续接核对原工具回执，运行记录减少误报的待核对项。
-- 详见 [发行说明](releases/v0.9.9-rc.4.md)。
+- 详见 [发行说明](releases/v0.9.9-rc.4.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.4)。
 
 ## v0.9.9-rc.3
 
 - 修复长任务活跃模型流被截断，以及成果和通知在故障后无法收尾。
 - 定时任务可只保留最新未开始的一轮，运行记录展示当前阶段和本轮截止。
-- 详见 [发行说明](releases/v0.9.9-rc.3.md)。
+- 详见 [发行说明](releases/v0.9.9-rc.3.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.3)。
 
 ## v0.9.9-rc.2
 
 - 修复模型结果被结算超时误报、连接中断恢复与旧工具占用问题。
 - 修复对话历史加载与滚动定位，正式回复和运行过程分开展示。
-- 详见 [发行说明](releases/v0.9.9-rc.2.md)。
+- 详见 [发行说明](releases/v0.9.9-rc.2.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.2)。
+
+## v0.9.9-rc.1
+
+支持直接交付 Markdown 新稿。改进凭据读取超时后的恢复和后台命令停止时的资源释放。
+
+[完整发行说明](releases/v0.9.9-rc.1.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9-rc.1)
+
+## v0.9.8
+
+汇总 0.9.8 系列在助理协作、失败恢复和微信通知方面的改进。
+
+[完整发行说明](releases/v0.9.8.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8)
+
+## v0.9.8-rc.8
+
+支持配置长期 Agent，也可以按任务临时组合模型、工具和技能。文本模型收到图片时可请视觉模型协助。
+
+[完整发行说明](releases/v0.9.8-rc.8.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.8)
 
 ## v0.9.8-rc.7
 
-## New features
+### 新增功能
 
 - 新增工具占用查询与证据复核能力；助理可定位原调用，由 Host 自动解除已证明未执行或已完成的残留占用。
 
 - 受限巡检可检查等待凭据、审批和输入的运行，并记录哪些需要本人处理。
 
-## UX improvements
+### 使用体验
 
 - 工具运行诊断增加“按执行证据自动核对”，显示仍在执行或缺失证据的具体原因。
 - 本机与 SSH 工具结果标明执行来源、项目目录及观察时间，减少跨主机误诊。
@@ -113,7 +145,7 @@
 - 巡检提醒由 Host 的真实回执决定，模型漏写或误写标记不再导致漏提醒或多余提醒。
 - 已解决的等待不再继续计入当前人工处理数量；报告区分恢复运行成功与通知被平台接受。
 
-## Bug fixes
+### 问题修复
 
 - 修复启动阶段切换时管理连接短暂不可达、实例概览误报未核验，以及 CLI 只检查旧 ready 快照的问题。
 - 修复原生工具前置失败后残留未知占用、导致后续 Bash 一直受阻的问题；恢复不会重跑原操作。
@@ -123,46 +155,50 @@
 - 自动续接沿用原运行有效时限，不因实例默认时限调大而越过原上限；历史时限无法核实时转人工。
 - 保留批量提交回滚、跨库原身份复用和未知效果保护。
 
-## Breaking changes
+### 兼容性变化
 
 - `maintenance_finish` 的自动动作必须提供当前观察到的 `expectedJobVersion`。旧调用缺少字段时明确拒绝，不猜测版本。
 - 旧自动恢复记录缺少任务约束快照时不会自动启动，需要本人核对。升级不会自动修改任务或开启恢复授权。
 
+[完整发行说明](releases/v0.9.8-rc.7.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.7)
+
 ## v0.9.8-rc.6
 
-## New features
+### 新增功能
 
 - 新增定时巡检与受限恢复能力。本人可指定允许检查的项目、恢复动作和预算，模型核对后续接未完成的运行，或恢复已证明未发送的原有结果。
 - 提供 CLI 授权和巡检报告入口，可查看哪些已恢复、仍在运行，以及哪些需要本人处理。
 
-## UX improvements
+### 使用体验
 
 - 微信恢复通知命令使用独立代码块，可一键复制，操作方式与登录审批保持一致。
 - 巡检结果明确区分检查完成、恢复排队、恢复完成和通知状态，减少“显示成功但实际没检查”的困惑。
 - 报告显示检查范围、数量和覆盖状态；不再把未检查的范围当作没有问题。
 
-## Bug fixes
+### 问题修复
 
 - 修复定时任务缺少巡检工具的问题；缺少有效授权、未完成翻页或没有提交巡检回执时，不再记录为巡检成功。
 - 防止重复扫描、响应丢失和进程重启导致重复恢复；保留原成果、通知时间和微信发送限制。
 - 内容拒绝、凭据或批准需求、执行与发送结果不确定时，明确交由本人处理，不盲目重试。
 
-## Breaking changes
+### 兼容性变化
 
 - 无。升级不会自动修改现有任务或授予恢复权限；需要本人另行配置启用。
 
+[完整发行说明](releases/v0.9.8-rc.6.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.6)
+
 ## v0.9.8-rc.5
 
-### New features
+### 新增功能
 
 无新增功能，本版集中修复稳定性问题。
 
-### UX improvements
+### 使用体验
 
 - 凭据读取失败时显示易懂的原因说明，不再直接展示内部错误 JSON。
 - 区分临时读取故障与凭据未就绪，避免把繁忙或超时误导成密码错误。
 
-### Bug fixes
+### 问题修复
 
 - 修复本地凭据读取失败被误报为“模型上游网络 502”。
 - 修复凭据请求排队、超时和取消处理，避免过期请求继续执行或阻塞后续请求。
@@ -170,9 +206,11 @@
 - 修复清理失败覆盖已成功结果的问题，避免误报失败或重复请求模型。
 - 修复 kvault 会话收尾时偶发丢失操作响应、被报为通信失败的问题。
 
-### Breaking changes
+### 兼容性变化
 
 无。沿用原实例数据、Vault 和主密码，按原流程替换程序并重启即可。
+
+[完整发行说明](releases/v0.9.8-rc.5.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.5)
 
 ## v0.9.8-rc.4
 
@@ -181,7 +219,7 @@
 - 修复 prepare-failed 反复碰撞、重启与乱序来源计数、旧响应覆盖、取消预留泄漏和连续新消息回复被扣留的问题。
 - WebUI/CLI 增加本人恢复入口、真实等待原因及受控诊断；Agent 不获得续接码或恢复权限。
 - 发送账本故障暂停后续提交，只补记原结果；组件升级先验证单库备份，覆盖真实响应丢失与 SIGKILL。
-- 平台、升级和验收边界见[完整发行说明](releases/v0.9.8-rc.4.md)。
+- 平台、升级和验收边界见[完整发行说明](releases/v0.9.8-rc.4.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.4)。
 
 ## v0.9.8-rc.3
 
@@ -192,7 +230,7 @@
 - 通知组支持预演、选择已有内容补发及取消待发；显示前序阻塞和账户冷却，冲突保留选择。
 - 浏览器只读抓取与交互页面分开，减少项目根重复开库与空闲成果扫描。
 - 补充有来源与时间范围的安全诊断、组件备份和历史修正预演；未知效果不自动重跑。
-- 平台、升级和发行边界见[完整发行说明](releases/v0.9.8-rc.3.md)。
+- 平台、升级和发行边界见[完整发行说明](releases/v0.9.8-rc.3.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.3)。
 
 ## v0.9.8-rc.1
 
@@ -200,7 +238,7 @@
 - 新增工具运行诊断及本人精确恢复入口；执行前、执行中与收尾异常分别报告。
 - 保留已完成的工具结果，避免收尾异常误导模型重复执行。
 - 本机 CLI 可生成短时一次性工作台链接，不再依赖微信登录通知投递。
-- 各平台内置 kvault 0.5.0-rc.1；平台验证边界见 [完整发行说明](releases/v0.9.8-rc.1.md)。
+- 各平台内置 kvault 0.5.0-rc.1；平台验证边界见 [完整发行说明](releases/v0.9.8-rc.1.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.8-rc.1)。
 
 ## v0.9.7
 
@@ -212,7 +250,7 @@
 - 修复凭据解锁后仍等待的问题：未开始的任务恢复，未知结果转为待核对，保留成果与后续定时触发。
 - 修复任务私有浏览器目录导致的错误重启提示，保留真正配置变更与未知结果保护。
 - 改善模型等待、成果读取、审批、通知及设置交互；未显式配置的模型请求并发上限提高至 6，保留已有设置。
-- 五个平台内置 kvault 0.5.0-rc.1。平台与升级边界见 [完整发行说明](releases/v0.9.7.md)。
+- 五个平台内置 kvault 0.5.0-rc.1。平台与升级边界见 [完整发行说明](releases/v0.9.7.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7)。
 
 ## v0.9.7-rc.6
 
@@ -221,7 +259,9 @@
 - 微信连接新增发送管理和高级节奏设置，通知详情区分准备、发出、暂停和等待；配置冲突保留草稿。
 - 升级先备份相关库，补充发送前后断点、实际 SIGKILL 恢复与回退兼容检查。
 
-## 0.9.7-rc.5
+[完整发行说明](releases/v0.9.7-rc.6.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7-rc.6)
+
+## v0.9.7-rc.5
 
 - 定时任务支持执行与结果通知分开设置，默认仍只显示执行时间，完成后立即通知。
 - 高级设置可指定通知周期及迟到处理；运行和通知记录显示计划发送时间。
@@ -231,7 +271,9 @@
 - 相同错误重复到达时保留展开的详情与焦点，减少全局提示和浮层的重复重绘。
 - 五个平台 kvault 保持 0.5.0-rc.1；详见发行说明。
 
-## 0.9.7-rc.4
+[完整发行说明](releases/v0.9.7-rc.5.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7-rc.5)
+
+## v0.9.7-rc.4
 
 - 修正模型等待的真实阶段，默认模型请求并发由 3 提高为 6，保留明确配置和旧值。
 - 对话提供实际占用与直达设置入口，区分消息处理、模型请求和独立任务。
@@ -239,51 +281,52 @@
 - 改善审批、通知关闭、任务空态、工作台登录和版本维护的文案与操作层级。
 - 五个平台 kvault 保持 0.5.0-rc.1；详见发行说明。
 
-## 0.9.7-rc.3
+[完整发行说明](releases/v0.9.7-rc.4.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7-rc.4)
+
+## v0.9.7-rc.3
 
 - 修复解锁后任务、会话及专家协作仍显示等待解锁凭据的问题。
 - 明确未开始的任务自动恢复；结果未知的执行保留成果并转为待核对，不自动重跑。
 - 补齐旧等待记录、换绑准入、原子回滚、后续定时触发与真实页面自动刷新回归。
 - 五个平台 kvault 保持 0.5.0-rc.1；详见发行说明。
 
-## 0.9.7-rc.2
+[完整发行说明](releases/v0.9.7-rc.3.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7-rc.3)
+
+## v0.9.7-rc.2
 
 - 恢复微信多任务“正在输入中”提醒，按绑定汇总并每 5 秒续期，交错完成不互相取消。
 - 输入状态故障与模型执行、消息投递分离，补齐取消、换绑和独立专家协作状态。
 - 改进全量回归调度与浏览器复用，保留原有覆盖、真实超时和独占验证。
 - 五个平台 kvault 保持 0.5.0-rc.1。
 
-# Shining Buddy Release Notes
+[完整发行说明](releases/v0.9.7-rc.2.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7-rc.2)
 
 ## v0.9.7-rc.1
 
-修复定时任务浏览器配置误判，保留私有运行目录及真实变更保护。详见 [Release Notes](releases/v0.9.7-rc.1.md)。
+修复定时任务浏览器配置误判，保留私有运行目录及真实变更保护。详见 [发行说明](releases/v0.9.7-rc.1.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.7-rc.1)。
 
 ## v0.9.6
 
-零模型版本检测、存量实例自动启用、签名下载与确认后升级，详见 [Release Notes](releases/v0.9.6.md)。
+零模型版本检测、存量实例自动启用、签名下载与确认后升级，详见 [发行说明](releases/v0.9.6.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.6)。
 
-# 发行记录
+## v0.9.5
 
-安装包、发行说明与验证状态以 [GitHub Releases](https://github.com/leanowtech/ShiningBuddy/releases) 为准。
+可以连续派发任务，在任务执行中追加要求，并在同一项目或不同项目中并行处理。
 
-- `rc` 表示预发布；每个版本有独立附件、构建来源和 SHA256，不覆盖已发布文件。
-- 本仓库的 tag 对应公开文档提交；核心程序构建来源另记在安装包和 `release-manifest.json` 中。
+[完整发行说明](releases/v0.9.5.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.5)
 
 ## v0.9.4
 
-完善启动阶段、可中断迁移与恢复、备份全集核验、稳定进度和锁接管；保持单一实例配置真源。重建 macOS、Linux、Windows 构件。详见 [发行说明](releases/v0.9.4.md)。
+完善启动阶段、可中断迁移与恢复、备份全集核验、稳定进度和锁接管；保持单一实例配置真源。重建 macOS、Linux、Windows 构件。详见 [发行说明](releases/v0.9.4.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.4)。
 
 ## v0.9.3-rc.5
 
-macOS ARM64 旧实例启动兼容候选：统一配置下保留历史内置目录别名、更新项目根缓存、校验已有知识任务位置索引。实包验证启动恢复及 3,075 份历史文件不变。详见 [发行说明](releases/v0.9.3-rc.5.md)。
-
-## v0.9.3-rc.4
-
-macOS ARM64 启动修复候选：修复已有路径归属误判、控制库重复扫描和已完成导入的旧快照兼容问题。提供 GUI ZIP 和单文件 CLI，详见 [发行说明](releases/v0.9.3-rc.4.md)。
+macOS ARM64 旧实例启动兼容候选：统一配置下保留历史内置目录别名、更新项目根缓存、校验已有知识任务位置索引。实包验证启动恢复及 3,075 份历史文件不变。详见 [发行说明](releases/v0.9.3-rc.5.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.3-rc.5)。
 
 ## v0.9.3-rc.3
 
-完善二进制发行边界、GitHub 发行流程，以及 macOS、Linux、Windows 构件；包含 0.9.3 系列累计改善。详见 [发行说明](releases/v0.9.3-rc.3.md)。
+完善二进制发行边界、GitHub 发行流程，以及 macOS、Linux、Windows 构件；包含 0.9.3 系列累计改善。详见 [发行说明](releases/v0.9.3-rc.3.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.3-rc.3)。
 
-文档中的版本记录不表示对应安装包已经正式发布；草稿仍需维护者手动发布。
+## 历史候选说明
+
+[v0.9.3-rc.4](releases/v0.9.3-rc.4.md) 记录了 macOS ARM64 旧实例启动时的路径误判、重复扫描和快照兼容性修复。GitHub Releases 未列出该候选版的安装包。

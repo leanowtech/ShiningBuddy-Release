@@ -8,20 +8,23 @@ Shining Buddy 是运行在个人电脑或独立服务器上的个人助理，提
 
 本仓库提供安装包、发行说明、使用手册和问题反馈入口。核心源码不在本仓库发布。安装包随附运行所需的 JavaScript 和脚本，仍可被提取或逆向。
 
-- [下载安装包](https://github.com/leanowtech/ShiningBuddy/releases)
+- [下载最新正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/latest)
+- [查看全部版本和预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases) · [按版本查阅发行说明](CHANGELOG.md)
 - [安装与首次启动](docs/install.md)
 - [保留数据升级](docs/upgrade.md)
 - [故障排查](docs/troubleshooting.md)
-- [反馈问题](https://github.com/leanowtech/ShiningBuddy/issues/new/choose)
+- [反馈问题](https://github.com/leanowtech/ShiningBuddy-Release/issues/new/choose)
+
+**从旧版升级到 [v0.9.10](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10) 时，请[手动安装一次](docs/upgrade.md)。** 发行仓库已更名，旧版检查可能提示 `untrusted_update_url`。新版通过固定的 GitHub 仓库 ID 检查更新。
 
 ## 选择安装包
 
 | 系统 | 程序 | 文件名中的目标 |
 | --- | --- | --- |
-| Apple Silicon Mac | 菜单栏 GUI 或单文件 CLI | `macos-arm64` |
+| Apple Silicon Mac | 菜单栏应用（ZIP 或 DMG）或单文件 CLI | `macos-arm64` |
 | Linux ARM64 | 单文件 CLI | `linux-arm64` |
 | Linux x86_64 | 单文件 CLI | `linux-x64` |
-| Windows ARM64 / x64 | GUI ZIP 或单文件 CLI | `windows-arm64` / `windows-x64` |
+| Windows ARM64 / x64 | [v0.9.9](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9) 的 GUI ZIP 或单文件 CLI，v0.9.10 暂无 Windows 包 | `windows-arm64` / `windows-x64` |
 
 以具体 Release 的附件和平台验证状态为准。`rc` 是预发布版本；交叉构建成功不表示目标机器已完成验收。签名、公证状态见对应发行说明。
 

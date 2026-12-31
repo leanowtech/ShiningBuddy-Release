@@ -1,0 +1,37 @@
+# 公开发行仓库只收录文档、问题模板和品牌图片。
+# 安装包、校验清单和签名通过 GitHub Releases 的附件发布。
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/LICENSE.md
+
+# 公开手册
+!/docs/
+/docs/*
+!/docs/[a-z0-9-]*.md
+/docs/*[!a-z0-9-]*.md
+/docs/*/
+
+# 每个版本的发行说明
+!/releases/
+/releases/*
+!/releases/v[0-9]*.md
+/releases/v*[!0-9a-zA-Z.+-]*.md
+/releases/*/
+
+# 两个公开品牌文件
+!/brand/
+/brand/*
+!/brand/shining-buddy-art-logo.png
+!/brand/shining-buddy-icon.png
+/brand/*/
+
+# 仅允许问题模板，不包含其他 GitHub 配置
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/[a-z0-9-]*.yml
+/.github/ISSUE_TEMPLATE/*[!a-z0-9-]*.yml
+/.github/ISSUE_TEMPLATE/*/

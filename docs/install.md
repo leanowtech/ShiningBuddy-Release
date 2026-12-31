@@ -1,6 +1,6 @@
 # 安装与首次启动
 
-先在 [Releases](https://github.com/leanowtech/ShiningBuddy/releases) 选择系统与 CPU 架构对应的附件，阅读该版本的已知问题和验证状态。
+先在 [Releases](https://github.com/leanowtech/ShiningBuddy-Release/releases) 选择系统与 CPU 架构对应的附件，阅读该版本的已知问题和验证状态。
 
 ## 新助手的默认设置
 
@@ -10,7 +10,7 @@
 
 ## macOS GUI
 
-1. 解压 `Shining-Buddy-v<版本>-macos-arm64.zip`，得到 `Shining Buddy.app`，放到固定目录后打开。
+1. 打开 `Shining-Buddy-v<版本>-macos-arm64.dmg`，将 `Shining Buddy.app` 拷贝到「应用程序」后再打开。也可解压同版 ZIP 并把应用移到固定目录。
 2. 若 macOS 阻止打开，先核对下载摘要与发行说明的签名状态，再按「隐私与安全性」提示操作。
 3. 新用户选择「创建新助手…」；已有实例选择「打开已有助手…」，选中原数据目录。
 4. 点击「启动并打开工作台」，在 WebUI 完成密码、模型与通道设置。后续重启若提示解锁，使用原主密码在 WebUI 解锁。
@@ -37,6 +37,8 @@ chmod +x "$SB_CLI"
 服务器没有浏览器时，在监听 `0.0.0.0` 的前提下，将返回入口中的 `127.0.0.1` 或 `localhost` 换成服务器实际 IP，保留端口、路径与参数。打不开时核对监听地址、端口和防火墙；默认仅监听本机的服务不能直接通过外网访问。
 
 ## Windows
+
+v0.9.10 没有 Windows 安装包。Windows 用户请从 [v0.9.9 正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9) 下载对应架构的附件。以下步骤适用于提供 Windows 包的版本。
 
 完整解压对应架构的 GUI ZIP，保留其中所有文件，打开 `Shining Buddy.exe`，选择实例并打开 WebUI。CLI 的 PowerShell 示例：
 
