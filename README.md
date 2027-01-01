@@ -9,6 +9,7 @@ Shining Buddy 是运行在个人电脑或独立服务器上的个人助理，提
 本仓库提供安装包、发行说明、使用手册和问题反馈入口。核心源码不在本仓库发布。安装包随附运行所需的 JavaScript 和脚本，仍可被提取或逆向。
 
 - [下载最新正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/latest)
+- [试用 v0.9.11-rc.1 预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.1) · [查看首次设置和启动优化](releases/v0.9.11-rc.1.md)
 - [查看全部版本和预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases) · [按版本查阅发行说明](CHANGELOG.md)
 - [安装与首次启动](docs/install.md)
 - [保留数据升级](docs/upgrade.md)
@@ -24,7 +25,7 @@ Shining Buddy 是运行在个人电脑或独立服务器上的个人助理，提
 | Apple Silicon Mac | 菜单栏应用（ZIP 或 DMG）或单文件 CLI | `macos-arm64` |
 | Linux ARM64 | 单文件 CLI | `linux-arm64` |
 | Linux x86_64 | 单文件 CLI | `linux-x64` |
-| Windows ARM64 / x64 | [v0.9.9](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9) 的 GUI ZIP 或单文件 CLI，v0.9.10 暂无 Windows 包 | `windows-arm64` / `windows-x64` |
+| Windows ARM64 / x64 | [v0.9.9 正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9) 或 [v0.9.11-rc.1 预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.1) 的 GUI ZIP 和单文件 CLI | `windows-arm64` / `windows-x64` |
 
 以具体 Release 的附件和平台验证状态为准。`rc` 是预发布版本；交叉构建成功不表示目标机器已完成验收。签名、公证状态见对应发行说明。
 
