@@ -2,11 +2,15 @@
 
 先阅读目标 Release 的实例格式、平台验收、已知问题和回退说明。保持原数据目录与项目目录，不通过清空实例解决普通升级问题。
 
+## 升级到 v0.9.11-rc.2 前检查代理
+
+直接访问工作台的用户无需改动。通过域名访问时，检查可信代理是否覆盖了客户端提交的地址头。已有正确的 `X-Forwarded-For` 地址链可以继续使用。只发送 `X-Real-IP` 时，必须清除传入的 `X-Forwarded-For`，并将 `X-Real-IP` 覆盖为单个客户端 IP。请参考[反向代理配置](https://github.com/leanowtech/ShiningBuddy-Release/blob/v0.9.11-rc.2/docs/install.md#通过反向代理访问工作台)。
+
 ## 发行仓库更名后，旧版检查失败怎么办
 
 v0.9.9 及更早版本和 0.9.10 的预览版仍使用旧仓库地址。若检查失败或出现 `untrusted_update_url`，请在 macOS 或 Linux 上[下载 v0.9.10](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.10)，按下列步骤手动升级一次。新版使用固定的 GitHub 仓库 ID。重新安装旧版无法修复地址。
 
-v0.9.10 正式版没有 Windows 包。Windows 用户可继续使用 v0.9.9 正式版，或备份后手动试用 [v0.9.11-rc.1](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.1) 的 Windows 预览包。预览包为交叉构建，尚未在 Windows 实机验收。
+v0.9.10 正式版没有 Windows 包。Windows 用户可继续使用 v0.9.9 正式版，或备份后手动试用 [v0.9.11-rc.2](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.2) 的 Windows 预览包。预览包为交叉构建，尚未在 Windows 实机验收。
 
 1. 核对系统、CPU 架构和安装方式。下载对应程序及 `SHA256SUMS`，按[核对方法](https://github.com/leanowtech/ShiningBuddy-Release#下载后核对)验证文件。
 2. 等待在途任务结束，按下文对应平台的步骤备份并替换程序。继续使用原实例目录，不必更改设置、删除数据或提供 GitHub 令牌。
@@ -85,4 +89,4 @@ chmod +x "$SB_CLI"
 
 核对运行版本、项目、会话、计划与最近运行。凭据解锁后检查可用性，任务结果和通知送达分别核对。
 
-升级失败时保留旧程序、原数据和错误，先读[故障排查](https://github.com/leanowtech/ShiningBuddy-Release/blob/v0.9.11-rc.1/docs/troubleshooting.md)。只有目标版本支持原格式时才直接回退程序；格式升级后的回退按对应版本说明恢复备份。不要自动重跑结果未知的任务。
+升级失败时保留旧程序、原数据和错误，先读[故障排查](https://github.com/leanowtech/ShiningBuddy-Release/blob/v0.9.11-rc.2/docs/troubleshooting.md)。只有目标版本支持原格式时才直接回退程序；格式升级后的回退按对应版本说明恢复备份。不要自动重跑结果未知的任务。

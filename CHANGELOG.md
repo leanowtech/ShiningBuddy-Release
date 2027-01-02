@@ -8,6 +8,10 @@
 
 Git 标签指向公开文档提交。程序的构建来源记录在安装包和 `release-manifest.json` 中。附件和平台验证情况以对应版本的 GitHub Release 为准。
 
+## v0.9.11-rc.2
+
+通过可信反向代理访问时，即使代理只发送 `X-Real-IP`，微信登录提示和工作台也能显示客户端 IP，登录限频按该地址计算。[发行说明](releases/v0.9.11-rc.2.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.2)
+
 ## v0.9.11-rc.1
 
 首次使用时按三步完成密钥保护、微信绑定和模型设置。添加模型时可以选用服务商预设，保留原对话草稿。统一解锁页与工作台的 Logo，改善历史任务较多时的启动速度。[发行说明](releases/v0.9.11-rc.1.md) · [下载页](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.1)

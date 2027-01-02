@@ -8,7 +8,7 @@
 
 ## 打开工作台后，完成首次对话
 
-以下按钮和步骤对应 [v0.9.11-rc.1 预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.1)。使用 v0.9.10 正式版时，微信绑定后如有提示，请点「重新检查连接」，再到「设置 → 对话与模型」添加模型服务。
+以下按钮和步骤对应 [v0.9.11-rc.2 预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.2)。使用 v0.9.10 正式版时，微信绑定后如有提示，请点「重新检查连接」，再到「设置 → 对话与模型」添加模型服务。
 
 准备好手机微信和模型服务商提供的 API Key。下列步骤适用于新助手的默认微信登录方式，已有助手按页面提示解锁或继续使用。
 
@@ -51,7 +51,7 @@ chmod +x "$SB_CLI"
 
 ## Windows
 
-[v0.9.9 正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9) 和 [v0.9.11-rc.1 预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.1) 均提供 x64 和 ARM64 包。预览版为交叉构建，尚未在 Windows 实机验收。v0.9.10 正式版没有 Windows 包。
+[v0.9.9 正式版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.9) 和 [v0.9.11-rc.2 预览版](https://github.com/leanowtech/ShiningBuddy-Release/releases/tag/v0.9.11-rc.2) 均提供 x64 和 ARM64 包。预览版为交叉构建，尚未在 Windows 实机验收。v0.9.10 正式版没有 Windows 包。
 
 完整解压对应架构的 GUI ZIP，保留其中所有文件，打开 `Shining Buddy.exe`，选择实例并打开 WebUI。CLI 的 PowerShell 示例：
 
@@ -68,3 +68,18 @@ $SbData = Join-Path $env:USERPROFILE 'shining-buddy\instance'
 CLI 日常启动选择同一个 `data-dir` 即可，实例设置由其中的 `config.toml` 管理。实例外的项目目录需要另行备份。GUI 会保存实例书签，系统自启动登记位于操作系统规定的位置；这些入口不替代实例设置。
 
 在「设置 → 模型」管理模型服务和密钥，在「设置 → 凭据安全」查看凭据保护状态。不要在聊天、Issue 或截图中提交密码和密钥。
+
+## 通过反向代理访问工作台
+
+使用 IP 直连时可跳过本节。通过独立域名访问时，在「设置 → 界面与系统 → 工作台登录 → 配置反向代理」填写浏览器实际使用的地址，只信任你控制的代理 IP。代理须保留原始 Host、端口和 Origin，使用 HTTPS 时传递正确的外部协议。保存配置后重启服务。
+
+从 v0.9.11-rc.2 起，若可信代理未发送 `X-Forwarded-For`，工作台会读取单个 `X-Real-IP`。请在入口代理覆盖来自客户端的地址头。在直接面向浏览器的 Nginx 中，可在原有的 `location` 配置里使用以下两行。
+
+```nginx
+proxy_set_header X-Forwarded-For $remote_addr;
+proxy_set_header X-Real-IP $remote_addr;
+```
+
+若只发送 `X-Real-IP`，把第一行改为 `proxy_set_header X-Forwarded-For "";`。在 Kong Gateway 上请为对应的 Route 启用 `preserve_host`。多层代理要逐跳核对信任范围。工作台从右向左跳过可信代理，使用遇到的第一个未受信任的地址。
+
+部署后重新打开反向代理设置，核对“连接来源”是否为最后一跳代理，“识别到的客户端”是否为浏览器的出口 IP。
